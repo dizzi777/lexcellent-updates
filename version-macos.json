@@ -1,7 +1,7 @@
 {
-  "version": "1.1.18",
+  "version": "1.1.19",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.18/Lexcellent-1.1.18.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.18/Lexcellent-1.1.18.dmg",
-  "notes": "The Mac checks for changes less often while idle; the study queue is kept when nothing changed."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.19/Lexcellent-1.1.19.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.19/Lexcellent-1.1.19.dmg",
+  "notes": "Serbian: the app in Serbian (Latin and Cyrillic) and two alphabets in the card editor; fixes."
 }
