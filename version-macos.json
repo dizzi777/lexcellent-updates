@@ -1,7 +1,7 @@
 {
-  "version": "1.1.19",
+  "version": "1.1.20",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.19/Lexcellent-1.1.19.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.19/Lexcellent-1.1.19.dmg",
-  "notes": "Serbian: the app in Serbian (Latin and Cyrillic) and two alphabets in the card editor; fixes."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.20/Lexcellent-1.1.20.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.20/Lexcellent-1.1.20.dmg",
+  "notes": "Support is now a chat: open it from the menu, write to the team, attach photos or files and read our replies."
 }
