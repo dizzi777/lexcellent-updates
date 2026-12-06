@@ -1,7 +1,8 @@
 {
-  "version": "1.1.20",
+  "version": "1.1.21",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.20/Lexcellent-1.1.20.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.20/Lexcellent-1.1.20.dmg",
-  "notes": "Support is now a chat: open it from the menu, write to the team, attach photos or files and read our replies."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.21/Lexcellent-1.1.21.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.21/Lexcellent-1.1.21.dmg",
+  "notes": "History: a wrong typed answer can be marked as a typo, and it counts as correct."
 }
+
