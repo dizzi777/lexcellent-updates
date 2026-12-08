@@ -1,8 +1,8 @@
 {
-  "version": "1.1.22",
+  "version": "1.1.23",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.22/Lexcellent-1.1.22.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.22/Lexcellent-1.1.22.dmg",
-  "notes": "After a mistake the card waits for Next, the wrong letters are highlighted, and a typo can be counted with one click."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.23/Lexcellent-1.1.23.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.23/Lexcellent-1.1.23.dmg",
+  "notes": "A progress bar on the card shows how far each word is from Known and moves as you answer."
 }
 
