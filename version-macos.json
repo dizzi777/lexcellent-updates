@@ -1,8 +1,8 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.21/Lexcellent-1.1.21.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.21/Lexcellent-1.1.21.dmg",
-  "notes": "History: a wrong typed answer can be marked as a typo, and it counts as correct."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.22/Lexcellent-1.1.22.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.22/Lexcellent-1.1.22.dmg",
+  "notes": "After a mistake the card waits for Next, the wrong letters are highlighted, and a typo can be counted with one click."
 }
 
