@@ -1,7 +1,7 @@
 {
-  "version": "1.1.29",
+  "version": "1.1.30",
   "channel": "desktop2",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/v1.1.29/Lexcellent-Setup-1.1.29.exe",
-  "sha256": "221cf855a9efbe0f9e6d5d1cd75e4c6a548ea9f371bc8a3bd4c0aa898fd163e0",
-  "notes": "Desktop 1.1.29"
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/v1.1.30/Lexcellent-Setup-1.1.30.exe",
+  "sha256": "29fc94c1fbe5571bcd8e88744eec9eb7a3941b9831497d58dbaf573ec8e2a727",
+  "notes": "Desktop 1.1.30"
 }
