@@ -1,8 +1,7 @@
 {
-  "version": "1.1.24",
+  "version": "1.1.25",
   "channel": "macos",
-  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.24/Lexcellent-1.1.24.zip",
-  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.24/Lexcellent-1.1.24.dmg",
-  "notes": "Small improvements to the word progress bar."
+  "url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.25/Lexcellent-1.1.25.zip",
+  "dmg_url": "https://github.com/dizzi777/lexcellent-updates/releases/download/macos-v1.1.25/Lexcellent-1.1.25.dmg",
+  "notes": "Click the example on a card to see its translation."
 }
-
